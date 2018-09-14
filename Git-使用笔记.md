@@ -24,7 +24,7 @@ git rebase master
 2.rebase是同步master状态,并把新分支代码增加在其之后的做法
 
 ------------------------------
-git branch remove newbranch
+git branch -d newbranch
 
 ps:
 
