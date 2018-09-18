@@ -142,3 +142,7 @@ git pull <remote> master origin/master
 //一条危险的命令,强行推送...
 
 git push --force
+
+//做了一些变化,需要更新其他状态做工作,应该使用stash命令
+
+git stash
