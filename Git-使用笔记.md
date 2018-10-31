@@ -87,15 +87,15 @@ git config --global core.editor vim
 
 添加一些快捷方式(别名)
 
-git config --global xux.st status
+git config --global st status
 
-git config --global xux.co checkout
+git config --global co checkout
 
-git config --global xux.br branch
+git config --global br branch
 
-git config --global xux.up rebase
+git config --global up rebase
 
-git config --global xux.ci commit
+git config --global ci commit
 
 ---------------------------------------------
 git clone <remote or url>   //第一次
